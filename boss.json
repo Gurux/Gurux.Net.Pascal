@@ -1,9 +1,9 @@
 {
   "name": "Gurux.Net.Pascal",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "TCP and UDP clients and servers for Delphi and Free Pascal on Windows.",
   "dependencies": {
-    "github.com/Gurux/Gurux.Common.Pascal": "*"
+    "github.com/Gurux/Gurux.Common.Pascal": "1.0.1"
   },
   "mainsrc": "Development/",
   "projects": []
