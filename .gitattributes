@@ -1,0 +1,4 @@
+* text=auto
+*.pas text eol=crlf export-subst
+*.dpr text eol=crlf export-subst
+*.dpk text eol=crlf export-subst
